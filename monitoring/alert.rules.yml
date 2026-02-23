@@ -1,0 +1,11 @@
+groups:
+  - name: container-alerts
+    rules:
+      - alert: NodeExporterDown
+        expr: up{job="node"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Node Exporter is Down"
+          description: "Node Exporter has been down for more than 1 minute."

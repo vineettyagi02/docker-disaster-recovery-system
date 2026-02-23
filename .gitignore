@@ -1,0 +1,4 @@
+backups/
+backup.log
+node_modules/
+.env
